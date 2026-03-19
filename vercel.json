@@ -1,0 +1,25 @@
+{
+  "name": "lottery-analytics-hcc",
+  "version": 2,
+  "public": true,
+  "env": {
+    "GEMINI_API_KEY": {
+      "description": "Google Gemini API Key",
+      "required": false
+    },
+    "DATABASE_URL": {
+      "description": "Database connection URL (optional)",
+      "required": false
+    }
+  },
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "functions": {
+    "server.ts": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
